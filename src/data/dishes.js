@@ -1,0 +1,10 @@
+export const dishes = [
+  { id: 'biryani', name: 'Hyderabadi Chicken Biryani', description: 'Fragrant basmati, slow-cooked perfection.', category: 'Biryani', price: 249, veg: false, rating: '4.9', reviews: 128, image: 'photo-1563379091339-03246963d96c', badge: 'BESTSELLER' },
+  { id: 'pizza', name: 'Classic Margherita Pizza', description: 'Fresh mozzarella, basil & a little amore.', category: 'Pizza', price: 229, veg: true, rating: '4.8', reviews: 96, image: 'photo-1574071318508-1cdbab80d002', badge: 'FAN FAVORITE' },
+  { id: 'bowl', name: 'The Feel-Good Bowl', description: 'A colorful bowl of fresh, wholesome joy.', category: 'Healthy bowls', price: 199, veg: true, rating: '4.7', reviews: 84, image: 'photo-1512621776951-a57141f2eefd' },
+  { id: 'burger', name: 'Crispy Chicken Burger', description: 'Golden, crunchy & seriously satisfying.', category: 'Burgers', price: 179, veg: false, rating: '4.8', reviews: 112, image: 'photo-1568901346375-23c9450c58cd', badge: 'MUST TRY' },
+  { id: 'dosa', name: 'Golden Masala Dosa', description: 'Crispy dosa, potato masala & chutneys.', category: 'South Indian', price: 129, veg: true, rating: '4.8', reviews: 74, image: 'photo-1668236543090-82eba5ee5976' },
+  { id: 'cake', name: 'Chocolate Celebration Cake', description: 'Rich chocolate with a little extra joy.', category: 'Desserts', price: 159, veg: true, rating: '4.9', reviews: 68, image: 'photo-1578985545062-69928b1d9587' },
+  { id: 'curry', name: 'Homestyle Chicken Curry', description: 'A warming classic, full of bold spices.', category: 'Biryani', price: 269, veg: false, rating: '4.7', reviews: 91, image: 'photo-1603894584373-5ac82b2ae398' },
+  { id: 'vegpizza', name: 'Garden Fresh Pizza', description: 'Fresh veggies on a hand-stretched base.', category: 'Pizza', price: 259, veg: true, rating: '4.6', reviews: 57, image: 'photo-1513104890138-7c749659a591' },
+]
